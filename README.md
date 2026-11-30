@@ -21,37 +21,15 @@ I build reliable APIs and practical full-stack applications with C#, ASP.NET Cor
 
 ## Featured Project
 
-<a href="https://github.com/Sushant77a/TimeIsNow">
-  <img width="100%" alt="TimeIsNow — Personal Life Dashboard & Assistant" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:22D3EE&height=170&section=header&text=TimeIsNow&fontSize=52&fontColor=F8FAFC&fontAlignY=40&desc=Personal%20Life%20Dashboard%20%26%20Assistant&descAlignY=72&descSize=18" />
+<a href="https://github.com/Sushant77a/jarvis">
+  <img width="100%" alt="Jarvis — Personal Desktop Assistant for Linux" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:22D3EE&height=170&section=header&text=Jarvis&fontSize=52&fontColor=F8FAFC&fontAlignY=40&desc=Personal%20Desktop%20Assistant%20for%20Linux&descAlignY=72&descSize=18" />
 </a>
 
-A full-stack application for managing todos, journals, schedules, finances, goals, habits, practices, daily entries, and notes.
+Jarvis brings split-pane terminals, tasks, notes, pinned actions, and a persistent focus timer into a Linux desktop Command Center. I built the desktop app with Electron, React, and TypeScript, with an optional ASP.NET Core and SQLite to-do API.
 
-| Area | Implementation |
-|---|---|
-| Backend | .NET 10, ASP.NET Core, Clean Architecture |
-| Security | JWT access tokens, rotating HTTP-only refresh cookies, MCP tokens |
-| Data | MySQL 8, Entity Framework Core 10, migrations |
-| Frontend | React 19, TypeScript, Vite, Tailwind CSS |
-| AI & MCP | OpenAI/Anthropic-compatible providers, Streamable HTTP MCP server |
-| Operations | Docker Compose, health endpoints, Swagger, local development tooling |
-| Quality | Playwright end-to-end tests |
+Free to use, modify, and fork for noncommercial purposes under the PolyForm Noncommercial License 1.0.0.
 
-<details>
-<summary><b>Engineering highlights</b></summary>
-
-- Designed category-scoped life-management workflows across multiple domains
-- Implemented authentication and token rotation for secure multi-user access
-- Built a cleanly layered .NET backend with an EF Core/MySQL persistence layer
-- Added deterministic and AI-assisted weekly briefings
-- Exposed an MCP server with authenticated tools for a signed-in user's data
-- Developed a React/TypeScript client and Playwright end-to-end tests
-- Included MySQL migrations, Docker configuration, and local setup automation
-
-</details>
-
-[![View Project](https://img.shields.io/badge/View_Project-0F766E?style=flat-square&logo=github&logoColor=white)](https://github.com/Sushant77a/TimeIsNow)
-[![Read Documentation](https://img.shields.io/badge/Read_Documentation-0891B2?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/Sushant77a/TimeIsNow/blob/main/README.md)
+[View Jarvis](https://github.com/Sushant77a/jarvis) · [Installation guide](https://github.com/Sushant77a/jarvis#install-and-run-on-linux)
 
 ---
 
