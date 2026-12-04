@@ -8,7 +8,14 @@ My personal desktop assistant for Linux. Limepane brings split-pane terminals, t
 
 **[View source](https://github.com/Sushant77a/limepane)** · **[Install on Linux](https://github.com/Sushant77a/limepane#install-and-run-on-linux)** · [Noncommercial license](https://github.com/Sushant77a/limepane/blob/main/LICENSE.md)
 
-[![Limepane Command Center showing its lime orb, Activity panel, and Focus Time card](assets/jarvis-command-center.png)](https://github.com/Sushant77a/limepane)
+[![Limepane Command Center with its lime orb, Activity sidebar, and Focus Time card](assets/limepane-command-center.webp)](https://github.com/Sushant77a/limepane)
+
+<details>
+<summary>See the Habits workspace</summary>
+
+![Limepane Habits workspace showing the three-step Voice Practice routine and seven-day history](assets/limepane-habits.webp)
+
+</details>
 
 I built the desktop app with Electron, React, and TypeScript. A separate ASP.NET Core API uses SQLite to store to-dos.
 
