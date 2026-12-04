@@ -2,13 +2,13 @@
 
 I’m a backend-first engineer with two years of professional experience. I build C# and ASP.NET Core applications, from relational database design through production deployment.
 
-## Jarvis
+## Limepane
 
-My personal desktop assistant for Linux. Jarvis brings split-pane terminals, tasks, notes, pinned actions, and a persistent focus timer into one Command Center.
+My personal desktop assistant for Linux. Limepane brings split-pane terminals, tasks, notes, pinned actions, and a persistent focus timer into one Command Center.
 
-**[View source](https://github.com/Sushant77a/jarvis)** · **[Install on Linux](https://github.com/Sushant77a/jarvis#install-and-run-on-linux)** · [Noncommercial license](https://github.com/Sushant77a/jarvis/blob/main/LICENSE.md)
+**[View source](https://github.com/Sushant77a/limepane)** · **[Install on Linux](https://github.com/Sushant77a/limepane#install-and-run-on-linux)** · [Noncommercial license](https://github.com/Sushant77a/limepane/blob/main/LICENSE.md)
 
-[![Jarvis Command Center showing its lime orb, Activity panel, and Focus Time card](assets/jarvis-command-center.png)](https://github.com/Sushant77a/jarvis)
+[![Limepane Command Center showing its lime orb, Activity panel, and Focus Time card](assets/jarvis-command-center.png)](https://github.com/Sushant77a/limepane)
 
 I built the desktop app with Electron, React, and TypeScript. A separate ASP.NET Core API uses SQLite to store to-dos.
 
