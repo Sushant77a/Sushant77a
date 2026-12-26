@@ -1,4 +1,4 @@
-![Sushant, backend software engineer in India working with C#, .NET, PostgreSQL, and Docker](assets/profile-banner-v2.png)
+![Sushant, backend software engineer in India working with C#, .NET, PostgreSQL, and Docker](assets/profile-banner-v3.svg)
 
 I’m a backend-first engineer with two years of professional experience. I build C# and ASP.NET Core applications, from relational database design through production deployment.
 
@@ -8,10 +8,12 @@ A self-hosted web hub that bundles my personal apps behind a single port (`8000`
 
 **[View source](https://github.com/Sushant77a/limepane-web)** · **[Quick start with Docker](https://github.com/Sushant77a/limepane-web#quick-start-docker)**
 
-[![LimePane Notes — Obsidian-style WYSIWYG vault with color-coded nested folders](assets/limepane-web-notes.png)](https://github.com/Sushant77a/limepane-web)
+[![LimePane Web Hub — The Art of Everything](assets/limepane-web-hub.png)](https://github.com/Sushant77a/limepane-web)
 
 <details>
-<summary>See TimeIsNow v2</summary>
+<summary>See Notes and TimeIsNow v2</summary>
+
+![LimePane Notes — Obsidian-style WYSIWYG vault with color-coded nested folders](assets/limepane-web-notes.png)
 
 ![TimeIsNow v2 — Daily dashboard for todos, habits, goals, and finance](assets/limepane-web-timeisnow.png)
 
