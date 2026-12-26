@@ -25,8 +25,6 @@ A self-hosted web hub that bundles my personal apps behind a single port (`8000`
 
 **[View source](https://github.com/Sushant77a/limepane-web)** · **[Quick start with Docker](https://github.com/Sushant77a/limepane-web#quick-start-docker)**
 
-[![LimePane Web Hub showing the Notes and TimeIsNow v2 apps](assets/limepane-web-hub.png)](https://github.com/Sushant77a/limepane-web)
-
 <details>
 <summary>See Notes and TimeIsNow v2</summary>
 
