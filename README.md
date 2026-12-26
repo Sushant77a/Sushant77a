@@ -19,10 +19,29 @@ My personal desktop assistant for Linux. Limepane brings split-pane terminals, t
 
 I built the desktop app with Electron, React, and TypeScript. A separate ASP.NET Core API uses SQLite to store to-dos.
 
+## Limepane Web
+
+A self-hosted web hub that bundles my personal apps behind a single port (`8000`), one PostgreSQL database, and one Single Sign-On session — including an Obsidian-style **Notes** vault and **TimeIsNow v2** (todos, habits, goals, finance, and journal).
+
+**[View source](https://github.com/Sushant77a/limepane-web)** · **[Quick start with Docker](https://github.com/Sushant77a/limepane-web#quick-start-docker)**
+
+[![LimePane Web Hub showing the Notes and TimeIsNow v2 apps](assets/limepane-web-hub.png)](https://github.com/Sushant77a/limepane-web)
+
+<details>
+<summary>See Notes and TimeIsNow v2</summary>
+
+![LimePane Notes — Obsidian-style WYSIWYG vault with color-coded nested folders](assets/limepane-web-notes.png)
+
+![TimeIsNow v2 — Daily dashboard for todos, habits, goals, and finance](assets/limepane-web-timeisnow.png)
+
+</details>
+
+Built with a zero-dependency Python server, vanilla ES modules, ASP.NET Core for SSO, PostgreSQL, and Docker Compose.
+
 ## Engineering toolkit
 
 - **Backend** — C#, .NET, ASP.NET Core, REST APIs, authentication
-- **Data** — relational schema design, MySQL, Entity Framework Core, migrations
+- **Data** — relational schema design, PostgreSQL, MySQL, Entity Framework Core, migrations
 - **Frontend and delivery** — React, TypeScript, Playwright, Docker, Git, Visual Studio
 
 <details>
